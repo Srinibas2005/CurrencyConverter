@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: aqua;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  background-color: bisque;
+  border-radius: 1rem;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 450px;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+  text-decoration: underline;
+  margin-bottom: 15px;
+}
+
+.in {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.in input {
+  width: 50%;
+  margin-left: 10px;
+  text-align: center;
+  font-weight: bold;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  padding: 5px;
+}
+
+.dropdown {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 10px;
+}
+
+.from,
+.to {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+select {
+  padding: 6px;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+}
+
+img {
+  width: 40px;
+  border-radius: 8px;
+  border: 1px solid #00000030;
+}
+
+.info {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 20px 0;
+  color: #222;
+}
+
+#btn {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 0.75rem;
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+#btn:hover {
+  background-color: brown;
+  color: #fff;
+}
+
+
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+  }
+
+  .dropdown {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .from,
+  .to {
+    justify-content: space-between;
+  }
+
+  .in input {
+    width: 60%;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    background-color: #8ff;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  .in p {
+    font-size: 0.9rem;
+  }
+
+  .info {
+    font-size: 1rem;
+  }
+
+  #btn {
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+}
